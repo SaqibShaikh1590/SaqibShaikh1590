@@ -2,9 +2,11 @@
 
 I'm Saqib Shaikh
 
-I'm an aspiring **Data Analyst** with an MBA in Information Technology and 3+ years of professional experience in customer service, Now transitioning into the field of Data Analytics. I build **end-to-end data analytics projects**—from data cleaning, transformation, SQL querying, and data modeling to creating interactive Power BI dashboards that support business decision-making.
+I'm an aspiring MIS Executive / Data Analyst with an MBA in Information Technology and 3+ years of professional experience in customer service. I am currently transitioning into the field of Data Analytics and MIS Reporting, building my skills through internships, professional courses, and hands-on projects.
 
-This GitHub showcases projects completed during my **Data Analyst Internship**, along with analytics projects built while completing professional courses in **Power BI, SQL, and Excel**. Each project demonstrates my approach to solving business problems using data, visualization, and storytelling.
+I have experience working on end-to-end data analytics projects, including data cleaning and transformation, SQL querying, data modeling, report preparation, KPI tracking, and creating interactive Power BI dashboards. I enjoy working with data to identify trends, solve business problems, and support better decision-making.
+
+This GitHub showcases projects completed during my Data Analyst Internship, along with hands-on projects created while learning and practicing Power BI, SQL, Excel, and data analytics. These projects demonstrate my ability to work with data, create meaningful reports and dashboards, and turn raw information into useful business insights.
 
 ### 🛠️ Tools & Skills
 
@@ -15,6 +17,6 @@ This GitHub showcases projects completed during my **Data Analyst Internship**, 
 * Data Modeling & Relationships
 * Dashboard Development
 * KPI Reporting
-* AI Narratives and Data Storytelling
+* AI Narratives and Data Storytelling9
 
-📫 **Currently seeking a Data Analyst (Fresher) opportunity where I can turn data into meaningful business insights.**
+📫 **Currently seeking an entry-level MIS Executive or Data Analyst opportunity where I can apply my analytical skills, continue learning, and contribute to data-driven business decisions.**
